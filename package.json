@@ -1,0 +1,36 @@
+{
+  "name": "agent-utility-x402",
+  "version": "2.1.0",
+  "description": "Zero-bloat x402 v2 Base USDC paid micro-API (6 endpoints + OpenAPI 3.1 + favicon) & Streamable HTTP MCP Server (/mcp) for AI agents on Cloudflare Workers",
+  "type": "module",
+  "main": "src/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devtino2605/agent-utility-x402-mcp.git"
+  },
+  "homepage": "https://agent-utility-x402.hoaicoder0503.workers.dev",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node --check src/index.js && node --check src/mcp.js && node --check src/favicon.js && node --check src/abi-encode.js && node --check src/csv-schema.js && node --check src/structured-extract.js && node --check src/openapi.js && node --check test/worker.test.mjs",
+    "test": "node --test test/worker.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "streamable-http",
+    "x402",
+    "cloudflare-workers",
+    "base",
+    "usdc",
+    "ai-agents",
+    "bazaar",
+    "openapi",
+    "evm",
+    "micro-api"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}

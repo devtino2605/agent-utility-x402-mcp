@@ -1,0 +1,11 @@
+name = "agent-utility-x402"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+PAY_TO = "0x5137c33a731194ed2447ab46869ee8077fef6246"
+NETWORK = "eip155:8453"
+USDC_ASSET = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+FACILITATOR_URL = "https://api.cdp.coinbase.com/platform/v2/x402"
+MAX_TIMEOUT_SECONDS = "300"
