@@ -1,5 +1,7 @@
 # Agent Utility x402 MCP Server (`agent-utility-x402-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devtino2605-agent-utility-x402-mcp-10e722a8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devtino2605-agent-utility-x402-mcp-10e722a8)
+
 [![Version](https://img.shields.io/badge/version-2.1.0-0052FF)](https://agent-utility-x402.hoaicoder0503.workers.dev/health)
 [![MCP Protocol](https://img.shields.io/badge/MCP-2025--03--26%20%7C%20Streamable%20HTTP-7C3AED)](https://agent-utility-x402.hoaicoder0503.workers.dev/.well-known/mcp.json)
 [![x402 Protocol](https://img.shields.io/badge/x402-v2%20Base%20USDC-0052FF)](https://agent-utility-x402.hoaicoder0503.workers.dev/.well-known/x402)
